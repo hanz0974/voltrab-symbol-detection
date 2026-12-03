@@ -1,0 +1,6 @@
+size_px_at_model_input,independent_correct,independent_total,original_test_correct,original_test_total
+0-20,0,70,1,7
+20-30,4,97,7,9
+30-40,2,39,33,35
+40-60,10,51,21,22
+60+,7,29,34,39

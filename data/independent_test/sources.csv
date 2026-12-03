@@ -1,0 +1,7 @@
+project_id,label_files_prefix,images,symbols,building,document_type,platform,super_resolution,url
+MEP,MEP-L2-02,2,38,Office building (level 2),MEP drawing set,public PDF,no,TBD
+bpbd,slideshare-ded-bpbd-hst,4,25,Disaster management agency office (BPBD HST),Detailed engineering design (electrical),Slideshare preview,FSRCNN 2x,TBD
+kecamatan,slideshare-ta-payangan-gedung-kecamatan,11,164,Sub-district office (Payangan),Final project report drawings,Slideshare preview,FSRCNN 2x,TBD
+koperasi,slideshare-mep-koperasi-merah-putih,4,35,Cooperative building (Koperasi Merah Putih),MEP drawing set,Slideshare preview,FSRCNN 2x,TBD
+pasar_ikan,pasar-ikan-lengkong-ded,4,14,Fish market (Lengkong),Detailed engineering design (electrical),public PDF,no,TBD
+pdf_lt2,pdf-denah-instalasi-listrik-lt-2,1,10,Two-storey building (level 2),Electrical installation plan,public PDF,no,TBD

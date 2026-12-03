@@ -1,0 +1,4 @@
+scenario,correct,reference,predictions,micro_precision,micro_recall,micro_recall_ci95,recall_double_switch,recall_single_switch,recall_socket_outlet,recall_lighting_point,recall_switch_merged
+zero_shot_reported_model,23,286,37,0.622,0.080,0.054-0.118,0.053,0.000,0.136,0.081,0.044
+control_finetune_original_data_only,42,286,62,0.677,0.147,0.111-0.193,0.105,0.000,0.341,0.127,0.111
+lopo_finetune_plus_other_five_projects,141,286,159,0.887,0.493,0.436-0.551,0.053,0.038,0.523,0.589,0.089

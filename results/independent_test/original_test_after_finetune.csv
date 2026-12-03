@@ -1,0 +1,9 @@
+model,correct_of_112,macro_recall
+reported_model_reexported,95,0.653
+control_finetune_original_data_only,95,0.812
+lopo_MEP,97,0.784
+lopo_bpbd,96,0.746
+lopo_kecamatan,99,0.796
+lopo_koperasi,95,0.707
+lopo_pasar_ikan,95,0.741
+lopo_pdf_lt2,94,0.771

@@ -1,0 +1,4 @@
+# Labels only. Images are not redistributed (third-party documents); see sources.csv.
+# Pre-processing in Roboflow: auto-orient, fit (white edges) in 1280x1280. Labels are YOLO (normalised to the 1280x1280 canvas).
+nc: 4
+names: ['saklar ganda', 'saklar tunggal', 'stop kontak', 'titik lampu']   # double switch, single switch, socket outlet, lighting point
