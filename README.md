@@ -59,7 +59,7 @@ After fine-tuning, the models still detected 94–99 of the 112 original test sy
 ## Data availability
 
 - **Training and original test plans** belong to a design consultant and cannot be redistributed. Only their file names and partition are listed in `data/splits/`.
-- **Independent test set**: the images come from third-party documents and are not redistributed. `data/independent_test/sources.csv` lists the projects, and `labels/` holds the YOLO annotations (normalised to the 1280 × 1280 canvas produced by Roboflow "auto-orient" and "fit (white edges) in 1280 × 1280"). Pages of three projects (19 images) were only available as low-resolution slide previews and had been enlarged 2× with FSRCNN super-resolution when the documents were compiled. The labels were drawn from scratch by the first author without model assistance and were not verified by experts.
+- **Independent test set**: the images come from third-party documents and are not redistributed. `data/independent_test/sources.csv` lists the projects and the type of each source document (the original download links were not recorded when the documents were collected), and `labels/` holds the YOLO annotations (normalised to the 1280 × 1280 canvas produced by Roboflow "auto-orient" and "fit (white edges) in 1280 × 1280"). Pages of three projects (19 images) were only available as low-resolution slide previews and had been enlarged 2× with FSRCNN super-resolution when the documents were compiled. The labels were drawn from scratch by the first author without model assistance and were not verified by experts.
 
 ## Reproducing the experiments
 
